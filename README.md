@@ -6,6 +6,7 @@ sloving the leetcode problem and documenting it
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
@@ -19,4 +20,12 @@ sloving the leetcode problem and documenting it
 | [1148-article-views-i](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Array
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Two Pointers
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
