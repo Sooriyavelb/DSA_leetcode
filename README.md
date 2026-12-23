@@ -23,9 +23,15 @@ sloving the leetcode problem and documenting it
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Sooriyavelb/DSA_leetcode/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
